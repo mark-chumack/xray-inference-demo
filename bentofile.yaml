@@ -1,0 +1,12 @@
+service: "service:VisionInferenceService"
+labels:
+  owner: mark-chumack
+  stage: dev
+include:
+  - "service.py"
+python:
+  packages:
+    - torch
+    - torchvision
+    - pillow
+    - pydantic
